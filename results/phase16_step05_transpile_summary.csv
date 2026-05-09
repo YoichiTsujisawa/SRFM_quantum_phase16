@@ -1,0 +1,15 @@
+circuit_id,phase16_case_id,basis,backend_name,optimization_level,seed_transpiler,transpiled_depth,transpiled_num_cx,transpiled_num_ecr,transpiled_num_cz,transpiled_num_rzz,transpiled_num_2q_gates,transpiled_2q_gate_types,transpiled_size,transpiled_width,transpiled_qasm_path
+phase16_case_01_zbasis,phase16_case_01,z,ibm_fez,1,42,32,0,0,12,0,12,cz,73,160,E:\SRFM_QUANTUM_PHASE16\circuits\transpiled\phase16_case_01_zbasis_ibm_fez_transpiled.qasm
+phase16_case_01_xbasis,phase16_case_01,x,ibm_fez,1,42,32,0,0,12,0,12,cz,73,160,E:\SRFM_QUANTUM_PHASE16\circuits\transpiled\phase16_case_01_xbasis_ibm_fez_transpiled.qasm
+phase16_case_02_zbasis,phase16_case_02,z,ibm_fez,1,42,33,0,0,12,0,12,cz,80,160,E:\SRFM_QUANTUM_PHASE16\circuits\transpiled\phase16_case_02_zbasis_ibm_fez_transpiled.qasm
+phase16_case_02_xbasis,phase16_case_02,x,ibm_fez,1,42,33,0,0,12,0,12,cz,80,160,E:\SRFM_QUANTUM_PHASE16\circuits\transpiled\phase16_case_02_xbasis_ibm_fez_transpiled.qasm
+phase16_case_03_zbasis,phase16_case_03,z,ibm_fez,1,42,33,0,0,12,0,12,cz,80,160,E:\SRFM_QUANTUM_PHASE16\circuits\transpiled\phase16_case_03_zbasis_ibm_fez_transpiled.qasm
+phase16_case_03_xbasis,phase16_case_03,x,ibm_fez,1,42,33,0,0,12,0,12,cz,80,160,E:\SRFM_QUANTUM_PHASE16\circuits\transpiled\phase16_case_03_xbasis_ibm_fez_transpiled.qasm
+phase16_case_04_zbasis,phase16_case_04,z,ibm_fez,1,42,33,0,0,12,0,12,cz,80,160,E:\SRFM_QUANTUM_PHASE16\circuits\transpiled\phase16_case_04_zbasis_ibm_fez_transpiled.qasm
+phase16_case_04_xbasis,phase16_case_04,x,ibm_fez,1,42,33,0,0,12,0,12,cz,80,160,E:\SRFM_QUANTUM_PHASE16\circuits\transpiled\phase16_case_04_xbasis_ibm_fez_transpiled.qasm
+phase16_case_05_zbasis,phase16_case_05,z,ibm_fez,1,42,33,0,0,12,0,12,cz,80,160,E:\SRFM_QUANTUM_PHASE16\circuits\transpiled\phase16_case_05_zbasis_ibm_fez_transpiled.qasm
+phase16_case_05_xbasis,phase16_case_05,x,ibm_fez,1,42,33,0,0,12,0,12,cz,80,160,E:\SRFM_QUANTUM_PHASE16\circuits\transpiled\phase16_case_05_xbasis_ibm_fez_transpiled.qasm
+phase16_case_06_zbasis,phase16_case_06,z,ibm_fez,1,42,33,0,0,12,0,12,cz,80,160,E:\SRFM_QUANTUM_PHASE16\circuits\transpiled\phase16_case_06_zbasis_ibm_fez_transpiled.qasm
+phase16_case_06_xbasis,phase16_case_06,x,ibm_fez,1,42,33,0,0,12,0,12,cz,80,160,E:\SRFM_QUANTUM_PHASE16\circuits\transpiled\phase16_case_06_xbasis_ibm_fez_transpiled.qasm
+phase16_case_07_zbasis,phase16_case_07,z,ibm_fez,1,42,33,0,0,12,0,12,cz,80,160,E:\SRFM_QUANTUM_PHASE16\circuits\transpiled\phase16_case_07_zbasis_ibm_fez_transpiled.qasm
+phase16_case_07_xbasis,phase16_case_07,x,ibm_fez,1,42,33,0,0,12,0,12,cz,80,160,E:\SRFM_QUANTUM_PHASE16\circuits\transpiled\phase16_case_07_xbasis_ibm_fez_transpiled.qasm

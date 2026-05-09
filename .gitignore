@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Build outputs
+dist/
+build/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# Generated hardware data cache
+hardware/jobs/*.json
+hardware/jobs/*.tmp
+
+# Local runtime cache
+*.bak
+
+# Large generated files
+*.zip
+
+# Python packaging
+*.egg-info/
+
+# Latex / Pandoc temp
+*.aux
+*.toc
+*.out
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz

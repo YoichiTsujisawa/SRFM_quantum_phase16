@@ -1,0 +1,8 @@
+short_case_id,phase16_case_id,phase16_case_role
+c01,phase16_case_01,deep_survival_anchor
+c02,phase16_case_02,stable_partial_retention
+c03,phase16_case_03,metastable_redistribution_typical
+c04,phase16_case_04,max_erosion_risk_point
+c05,phase16_case_05,high_basin_competition_point
+c06,phase16_case_06,metastable_low_erosion_edge
+c07,phase16_case_07,metastable_high_erosion_edge

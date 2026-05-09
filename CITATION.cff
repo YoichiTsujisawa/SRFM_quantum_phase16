@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: "SRFM Quantum Phase16: Hardware-Constrained Diagnostic Validation on IBM Quantum Systems"
+message: "If you use this work, please cite it using the metadata below."
+type: dataset
+
+authors:
+  - family-names: "Tsujisawa"
+    given-names: "Yoichi"
+
+abstract: >
+  SRFM Quantum Phase16 investigates whether metastable structural-survival
+  diagnostics remain partially interpretable under realistic IBM Quantum
+  hardware noise conditions. The study evaluates diagnostic persistence,
+  hardware drift, repeatability, and measurement-basis-dependent deformation
+  across ideal simulation, noisy-Aer simulation, and IBM hardware execution.
+
+keywords:
+  - SRFM
+  - quantum computing
+  - IBM Quantum
+  - metastability
+  - diagnostic persistence
+  - hardware validation
+  - entropy
+  - basis sensitivity
+
+license: MIT
+
+repository-code: "https://github.com/YoichiTsujisawa/SRFM_quantum_phase16"
+
+version: "1.0.0"
+
+date-released: 2026-05-09

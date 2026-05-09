@@ -1,0 +1,11 @@
+finding_id,finding,metric,value
+F1,Phase15 preserves the Phase14 basin interpretation while converting it into structural survival diagnostics.,noise_grid_points,64.0
+F2,The dominant diagnostic regime is metastable redistribution rather than direct erasure.,metastable_redistribution_zone,0.75
+F3,Metastable redistribution occupies most of the tested perturbation grid.,metastable_redistribution_zone_ratio,0.75
+F4,Deep survival appears as a narrow low-perturbation structural regime.,deep_survival_structure_ratio,0.125
+F5,Stable partial retention appears as an intermediate regime rather than as collapse.,stable_partial_retention_ratio,0.125
+F6,"The maximum erosion condition remains a high-pressure erosion point, not a total erasure-dominant collapse.",max_erasure_mass_at_tested_grid,0.22
+F7,Partial retention is the dominant redistribution state across the perturbation grid.,dominant_memory_state:partial,0.671875
+F8,Structural survival and erosion risk form a strong negative relation.,corr_SSS_ERI,-0.9959473381617209
+F9,"Basin competition remains high, supporting the interpretation of broad metastable redistribution.",mean_basin_competition_index,0.8386648608324576
+F10,Phase15 provides analyzer-compatible diagnostic outputs without publicly framing the work as tool development.,diagnostic_outputs,6.0

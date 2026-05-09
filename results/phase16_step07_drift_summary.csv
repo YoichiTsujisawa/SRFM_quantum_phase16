@@ -1,0 +1,2 @@
+mean_hw_drift_vs_ideal,max_hw_drift_vs_ideal,mean_hw_drift_vs_noisy,max_hw_drift_vs_noisy,hardware_corr_sss_entropy,hardware_corr_eri_entropy
+0.24687532953663996,0.6873257303801522,0.0627825448105948,0.12883549469659472,-0.3107972781129329,0.30340969593684414

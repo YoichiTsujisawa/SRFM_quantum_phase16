@@ -1,0 +1,2 @@
+selected_cases,circuits_generated,basis_count,n_qubits,mean_depth_untranspiled,max_depth_untranspiled,mean_2q_gates_untranspiled,max_2q_gates_untranspiled
+7,14,2,4,9.5,10,6.0,6

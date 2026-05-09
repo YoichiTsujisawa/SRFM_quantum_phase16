@@ -1,0 +1,3 @@
+simulation_type,circuits,mean_entropy,mean_parity_balance,mean_max_probability,mean_depth,mean_2q_gates
+ideal,14,2.8821168466445997,0.15164620535714285,0.39522879464285715,9.0,6.0
+noisy_aer,14,3.133081604330818,0.12336077008928571,0.35020228794642855,9.5,6.0

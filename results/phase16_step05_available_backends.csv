@@ -1,0 +1,4 @@
+backend_name,backend_version,num_qubits,basis_gates,coupling_map_size,pending_jobs,operational,status_msg
+ibm_fez,2,156,"cz,id,rz,sx,x",352,0,True,active
+ibm_marrakesh,2,156,"cz,id,rz,sx,x",352,0,True,active
+ibm_kingston,2,156,"cz,id,rz,sx,x",352,0,True,active

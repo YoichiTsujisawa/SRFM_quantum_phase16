@@ -1,0 +1,11 @@
+metric_a,metric_b,pearson_corr
+erosion_risk_index,structural_survival_score,-0.9959473381617208
+erosion_risk_index,survival_mass,-0.9809147537963299
+erosion_risk_index,erasure_mass,0.9150979156498577
+erosion_risk_index,degradation_index,0.994679221955672
+erosion_risk_index,basin_competition_index,0.9888432443669227
+erosion_risk_index,boundary_fragility,0.9898140869288616
+structural_survival_score,basin_competition_index,-0.975390857240385
+structural_survival_score,boundary_fragility,-0.9821428153999413
+structural_resistance_index,erosion_risk_index,-0.9946515359098359
+erosion_survival_tension,basin_competition_index,-0.9829943370660904

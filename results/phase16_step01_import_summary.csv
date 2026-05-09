@@ -1,0 +1,2 @@
+imported_cases,state_noise_min,state_noise_max,coupling_noise_min,coupling_noise_max,has_structural_survival_score,has_erosion_risk_index,has_diagnostic_regime
+64,0.0,0.2,0.0,0.2,True,True,False
